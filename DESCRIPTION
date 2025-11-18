@@ -1,0 +1,12 @@
+Package: m6APrediction
+Title: Prediction of m6A RNA Modification Sites
+Version: 1.0.0
+Authors@R: 
+    person("Chenyu", "Bao", , "Chenyu.Bao23@student.xjtlu.edu.cn", role = c("aut", "cre"))
+Description: Tools for encoding DNA sequences and predicting m6A RNA modification status using a pre-trained random forest model.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Depends: R (>= 3.5.0)
+Imports: randomForest
